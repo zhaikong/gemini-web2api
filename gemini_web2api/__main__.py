@@ -1,4 +1,9 @@
 """Entry point: python -m gemini_web2api"""
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import argparse
 import os
 
